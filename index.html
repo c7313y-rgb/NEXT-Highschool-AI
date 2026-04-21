@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edutex 高校版 | AI / DX講座ライブラリー</title>
+  <meta name="description" content="Edutexの高校向けAI・DX講座を体系的・視覚的に比較できる提案支援サイト" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero section">
+      <div class="hero-copy">
+        <div class="eyebrow">Edutex / High School AI & DX Course Library <span class="demo-badge">DEMO</span></div>
+        <h1>高校現場で選びやすい<br>AI / DX講座ライブラリー</h1>
+        <p>
+          情報I・情報II・探究・キャリア教育・DXハイスクール活用を前提に、
+          <strong>対象学年・教科横断・端末環境・到達目標</strong>で講座を再編成しました。
+          学校ごとの授業コマ数、レベル差、教員伴走の有無まで見据え、提案現場でそのまま使える高校版UIに再編集しています。
+        </p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">講座を探す</a>
+          <button id="copyProposalBtn" class="btn btn-secondary" type="button">学校提案メモをコピー</button>
+        </div>
+        <div class="hero-pills">
+          <span>全13講座を体系化</span>
+          <span>情報I / 情報II / 探究に対応</span>
+          <span>入門 → 実践 → 開発まで接続</span>
+          <span>学校別カスタマイズ前提</span>
+        </div>
+      </div>
+      <div class="hero-panel card glass">
+        <div class="hero-grid">
+          <div>
+            <div class="stat-value">13</div>
+            <div class="stat-label">高校向けに整理した講座数</div>
+          </div>
+          <div>
+            <div class="stat-value">4</div>
+            <div class="stat-label">情報I / 情報II / 探究 / 教員研修の主導線</div>
+          </div>
+          <div>
+            <div class="stat-value">3</div>
+            <div class="stat-label">リテラシー → 活用 → 開発の成長段階</div>
+          </div>
+          <div>
+            <div class="stat-value">50分</div>
+            <div class="stat-label">1コマ単位で再設計しやすい授業構成</div>
+          </div>
+        </div>
+        <div class="hero-map">
+          <div class="map-head">
+            <span>活用・表現</span>
+            <span>開発・実装</span>
+          </div>
+          <div class="map-box">
+            <span class="map-y top">高度</span>
+            <span class="map-y bottom">入門</span>
+            <div class="dot business intro">①</div>
+            <div class="dot business intro m365">②</div>
+            <div class="dot business mid">③</div>
+            <div class="dot business mid google">④</div>
+            <div class="dot business mid excel">⑤</div>
+            <div class="dot business mid pm">⑥</div>
+            <div class="dot technical mid gemini">⑦</div>
+            <div class="dot technical mid dify">⑧</div>
+            <div class="dot technical mid cursor">⑨</div>
+            <div class="dot technical mid copilot">⑩</div>
+            <div class="dot technical mid claude">⑪</div>
+            <div class="dot technical high sdd">⑫</div>
+            <div class="dot technical high lc">⑬</div>
+          </div>
+          <div class="map-legend-wrap">
+            <div class="map-legend-title">番号凡例｜分布図に対応する講座一覧</div>
+            <ol class="map-legend">
+              <li><span class="legend-no">①</span><span>生成AIリテラシー基礎</span></li>
+              <li><span class="legend-no">②</span><span>AI倫理・著作権・情報モラル</span></li>
+              <li><span class="legend-no">③</span><span>プロンプトデザイン実践</span></li>
+              <li><span class="legend-no">④</span><span>Google Workspace × Gemini 学習活用</span></li>
+              <li><span class="legend-no">⑤</span><span>情報I データ活用 with AI</span></li>
+              <li><span class="legend-no">⑥</span><span>探究テーマ設計＆課題解決</span></li>
+              <li><span class="legend-no">⑦</span><span>画像・動画生成による表現制作</span></li>
+              <li><span class="legend-no">⑧</span><span>ノーコードAIアプリ開発入門</span></li>
+              <li><span class="legend-no">⑨</span><span>CursorではじめるAIコーディング</span></li>
+              <li><span class="legend-no">⑩</span><span>GitHub Copilot 開発体験</span></li>
+              <li><span class="legend-no">⑪</span><span>AIエージェント設計入門</span></li>
+              <li><span class="legend-no">⑫</span><span>Python × 生成AI 実践</span></li>
+              <li><span class="legend-no">⑬</span><span>LangChain / LangGraph 上級探究</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section info-band">
+        <div class="info-card card">
+          <div class="info-title">高校版での訴求ポイント</div>
+          <ul>
+            <li>情報I / 情報II / 探究 / キャリア教育に接続しやすい設計</li>
+            <li>1コマ50分から集中講座まで柔軟に再編可能</li>
+            <li>高校生向けと教員向けを分けて提案可能</li>
+            <li>学校の端末環境に合わせて運用パターンを調整</li>
+          </ul>
+        </div>
+        <div class="info-card card">
+          <div class="info-title">導入イメージ</div>
+          <ol>
+            <li>学校の課題・対象学年・端末環境を整理</li>
+            <li>講座ライブラリーから軸講座を選定</li>
+            <li>コマ数・成果物・評価観点を設計</li>
+            <li>授業実施後、次年度計画へ接続</li>
+          </ol>
+        </div>
+        <div class="info-card card emphasis">
+          <div class="info-title">受講後に目指す生徒像</div>
+          <ul>
+            <li>生成AIの基本理解と安全な使い方を説明できる</li>
+            <li>AIを使って調査・整理・表現・発表まで一連で実践できる</li>
+            <li>簡易アプリやエージェントの構造を理解し、発展学習へ進める</li>
+            <li>進路選択や探究発表にAIを適切に活用できる</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="advisor" class="section advisor-grid">
+        <div class="card advisor-card">
+          <div class="section-heading">
+            <div>
+              <div class="kicker">Quick Advisor</div>
+              <h2>おすすめ講座診断</h2>
+            </div>
+            <p>学年・対象・導入目的を選ぶと、学校提案に向く講座を上位表示します。</p>
+          </div>
+          <div class="advisor-form">
+            <label>
+              <span>端末・環境</span>
+              <select id="envSelect">
+                <option value="">指定なし</option>
+                <option value="Google Workspace">Google Workspace / Chromebook中心</option>
+                <option value="Microsoft 365">Windows / Microsoft 365中心</option>
+                <option value="汎用生成AI">汎用生成AI中心</option>
+                <option value="開発演習環境">開発演習環境あり</option>
+                <option value="Mixed">複数混在</option>
+              </select>
+            </label>
+            <label>
+              <span>主な対象</span>
+              <select id="audienceSelect">
+                <option value="">指定なし</option>
+                <option value="高校1年生">高校1年生</option>
+                <option value="高校2-3年生">高校2-3年生</option>
+                <option value="情報科教員">情報科教員</option>
+                <option value="探究担当">探究担当</option>
+                <option value="有志・部活動">有志・部活動</option>
+                <option value="高校生共通">高校生共通</option>
+              </select>
+            </label>
+            <label>
+              <span>導入目的</span>
+              <select id="goalSelect">
+                <option value="">指定なし</option>
+                <option value="情報I対応">情報I対応</option>
+                <option value="情報II対応">情報II対応</option>
+                <option value="探究学習">探究学習</option>
+                <option value="キャリア教育">キャリア教育</option>
+                <option value="作品制作">作品制作</option>
+                <option value="校務効率化">教員の校務効率化</option>
+                <option value="AI開発体験">AI開発体験</option>
+                <option value="DXハイスクール">DXハイスクール活用</option>
+              </select>
+            </label>
+            <label>
+              <span>希望難易度</span>
+              <select id="levelSelect">
+                <option value="">指定なし</option>
+                <option value="入門">入門</option>
+                <option value="中級">中級</option>
+                <option value="上級">上級</option>
+              </select>
+            </label>
+          </div>
+          <div class="advisor-actions">
+            <button id="runDiagnosisBtn" class="btn btn-primary" type="button">診断する</button>
+            <button id="resetDiagnosisBtn" class="btn btn-ghost" type="button">リセット</button>
+          </div>
+          <div id="diagnosisResult" class="diagnosis-result empty">条件を選ぶと、おすすめ上位3講座を表示します。</div>
+        </div>
+
+        <div class="card compare-card">
+          <div class="section-heading">
+            <div>
+              <div class="kicker">Compare</div>
+              <h2>比較候補</h2>
+            </div>
+            <p>候補講座を最大3件まで比較できます。</p>
+          </div>
+          <div id="compareEmpty" class="compare-empty">講座カードの「比較に追加」を押してください。</div>
+          <div id="compareTableWrap" class="compare-table-wrap hidden"></div>
+        </div>
+      </section>
+
+      <section id="catalog" class="section catalog-section">
+        <div class="section-heading stack-on-mobile">
+          <div>
+            <div class="kicker">Course Library</div>
+            <h2>講座一覧</h2>
+          </div>
+          <p>高校の授業設計・教員研修・探究企画に合わせて横断検索・比較ができます。</p>
+        </div>
+
+        <div class="card filter-panel">
+          <div class="filter-top">
+            <label class="search-box">
+              <span class="sr-only">検索</span>
+              <input id="searchInput" type="text" placeholder="講座名・教科・対象者・目的で検索" />
+            </label>
+            <div class="preset-wrap" id="presetWrap"></div>
+          </div>
+
+          <div class="filter-groups">
+            <div>
+              <div class="filter-label">難易度</div>
+              <div class="chip-group" id="levelChips"></div>
+            </div>
+            <div>
+              <div class="filter-label">カテゴリ</div>
+              <div class="chip-group" id="categoryChips"></div>
+            </div>
+            <div>
+              <div class="filter-label">実施環境</div>
+              <div class="chip-group" id="platformChips"></div>
+            </div>
+            <div>
+              <div class="filter-label">主対象</div>
+              <div class="chip-group" id="audienceChips"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          <div>
+            <div class="results-head">
+              <div><strong id="resultCount">0</strong> 件の講座</div>
+              <div class="view-note">クリックすると右側に詳細表示</div>
+            </div>
+            <div id="courseGrid" class="course-grid"></div>
+          </div>
+          <aside class="detail-panel card" id="detailPanel">
+            <div class="detail-empty">左の講座を選択すると、ここに講座詳細が表示されます。</div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section footer-card card">
+        <div>
+          <div class="kicker">Edutex DEMO</div>
+          <h2>高校提案用デモサイト</h2>
+        </div>
+        <p>
+          本サイトは、Edutexが高校向けにAI / DX講座を提案するためのデモ版です。
+          学校ごとのコマ数、対象学年、端末環境、成果物、評価観点に応じて再編集できます。
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="courses.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
